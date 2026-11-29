@@ -23,7 +23,7 @@ class PagesController extends Controller
     public function store(Request $request)
     {
 
-        $request->validate([
+        $data = $request->validate([
             'name' => 'required|string|regex:/^[a-zA-Z\s]+$/|min:5|max:20',
             'email' => 'required|email',
             'topic' => 'required',
@@ -33,7 +33,7 @@ class PagesController extends Controller
         // return dd($request);
         // return $request->all();
         // return "Form submit successfully";
-        return view('pages.contact');
+        return view('pages.contact_info', compact('data'));
     }
 
 }

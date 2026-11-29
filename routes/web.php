@@ -13,3 +13,4 @@ Route::get('/contact-us', [PagesController::class, 'contact']);
 
 Route::post('/contact-form', [PagesController::class, 'store']);
 
+
